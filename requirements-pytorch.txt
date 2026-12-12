@@ -1,0 +1,9 @@
+torch>=2.8,<3
+numpy>=1.26,<2.3
+pandas>=2.2,<3
+scikit-learn>=1.5,<1.8
+matplotlib>=3.9,<4
+joblib>=1.4,<2
+nbformat>=5.10,<6
+ipykernel>=6.29,<8
+ipython>=8.22,<10
